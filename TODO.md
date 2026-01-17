@@ -1,0 +1,3 @@
+- [x] Update postcss.config.js to use '@tailwindcss/postcss'
+- [x] Fix Footer.js anchor tags by replacing with buttons for accessibility
+- [x] Test the build to ensure errors are resolved
